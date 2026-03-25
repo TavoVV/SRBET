@@ -1,0 +1,11 @@
+```
+# Visual Basic build artifacts
+*.vbproj.user
+*.userprefs
+bin/
+obj/
+Debug/
+Release/
+*.suo
+*.user
+```
